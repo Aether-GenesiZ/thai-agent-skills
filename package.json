@@ -3,6 +3,6 @@
   "version": "0.1.1",
   "private": true,
   "devDependencies": {
-    "tsx": "4.23.15"
+    "tsx": "4.23.17"
   }
 }
